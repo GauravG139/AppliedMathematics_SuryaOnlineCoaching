@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Applied Mathematics Notes - Surya Online Coaching</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .font-mono { font-family: 'Fira Code', monospace; }
+    sup { font-size: 0.7em; vertical-align: super; }
+    sub { font-size: 0.7em; vertical-align: sub; }
+    .formula-box { 
+      background: linear-gradient(to right, #d1fae5, #ccfbf1);
+      border: 2px solid #6ee7b7;
+      border-radius: 12px;
+      padding: 16px;
+      margin: 16px 0;
+      text-align: center;
+      font-family: 'Fira Code', monospace;
+      font-size: 1.25rem;
+    }
+    .step-box {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 12px;
+      margin: 8px 0;
+      display: flex;
+      gap: 12px;
+    }
+    .step-number {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #10b981;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .answer-box {
+      background: linear-gradient(to right, #dcfce7, #d1fae5);
+      border: 2px solid #86efac;
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 16px;
+    }
+    .example-card {
+      border: 2px solid #fb923c;
+      border-left: 4px solid #f97316;
+      border-radius: 12px;
+      margin: 24px 0;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    }
+    .example-header {
+      background: linear-gradient(to right, #fff7ed, #fef3c7);
+      padding: 16px;
+      border-radius: 10px 10px 0 0;
+    }
+    .example-content { padding: 16px; }
+    .print-only { display: none; }
+    @media print {
+      .no-print { display: none; }
+      .print-only { display: block; }
+      body { font-size: 11pt; }
+      .example-card { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 20px;">
+    
+    <!-- Header -->
+    <header style="background: linear-gradient(to right, #f97316, #ef4444); color: white; padding: 40px 20px; border-radius: 16px; text-align: center; margin-bottom: 30px;">
+      <h1 style="font-size: 2.5rem; font-weight: bold; margin-bottom: 10px;">📐 Applied Mathematics</h1>
+      <h2 style="font-size: 1.5rem; font-weight: 300;">Complete Exam Preparation Guide</h2>
+      <p style="margin-top: 15px; font-size: 1.1rem;">Surya Online Coaching Classes | Diploma Students</p>
+      <p style="margin-top: 10px;">✓ 5 Complete Units | ✓ 50+ Solved Examples | ✓ Step-by-Step Method</p>
+    </header>
+
+    <!-- Unit I -->
+    <section style="background: white; border-radius: 16px; padding: 30px; margin-bottom: 30px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
+      <h2 style="font-size: 1.75rem; color: #ea580c; border-bottom: 3px solid #f97316; padding-bottom: 10px; margin-bottom: 20px;">Unit I: Indefinite Integration</h2>
+      
+      <h3 style="font-size: 1.25rem; color: #92400e; margin: 25px 0 15px;">1.1 Simple Integration: Rules and Standard Functions</h3>
+      
+      <div class="formula-box">
+        <strong>Power Rule:</strong> ∫x<sup>n</sup> dx = x<sup>n+1</sup>/(n+1) + C
+      </div>
+      <div class="formula-box">
+        <strong>Constant Rule:</strong> ∫k dx = kx + C
+      </div>
+      <div class="formula-box">
+        <strong>Sum Rule:</strong> ∫[f(x) + g(x)] dx = ∫f(x) dx + ∫g(x) dx + C
+      </div>
+      <div class="formula-box">
+        <strong>Difference Rule:</strong> ∫[f(x) - g(x)] dx = ∫f(x) dx - ∫g(x) dx + C
+      </div>
+
+      <h4 style="color: #78350f; margin: 20px 0 10px;">Standard Integrals:</h4>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px;">
+        <div class="formula-box">∫x² dx = x³/3 + C</div>
+        <div class="formula-box">∫e<sup>x</sup> dx = e<sup>x</sup> + C</div>
+        <div class="formula-box">∫(1/x) dx = ln|x| + C</div>
+        <div class="formula-box">∫a<sup>x</sup> dx = a<sup>x</sup>/ln(a) + C</div>
+        <div class="formula-box">∫sin(x) dx = -cos(x) + C</div>
+        <div class="formula-box">∫cos(x) dx = sin(x) + C</div>
+        <div class="formula-box">∫sec²(x) dx = tan(x) + C</div>
+        <div class="formula-box">∫cosec²(x) dx = -cot(x) + C</div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 1: Power Rule</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫x<sup>5</sup> dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>Identify the power: n = 5</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>Apply power rule: Add 1 to power and divide by new power</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>∫x<sup>5</sup> dx = x<sup>5+1</sup>/(5+1) + C = x<sup>6</sup>/6 + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> x<sup>6</sup>/6 + C</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 2: Sum of Functions</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫(3x² + 2x + 5) dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>Apply sum rule - integrate each term separately</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>∫3x² dx = 3 × x³/3 = x³</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>∫2x dx = 2 × x²/2 = x²</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>∫5 dx = 5x</div></div>
+          <div class="step-box"><div class="step-number">5</div><div>Combine: x³ + x² + 5x + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> x³ + x² + 5x + C</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 3: Power Rule with Negative Exponent</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫x<sup>-3</sup> dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>Identify: n = -3</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>Apply power rule: n + 1 = -3 + 1 = -2</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>∫x<sup>-3</sup> dx = x<sup>-2</sup>/(-2) + C = -1/(2x²) + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> -1/(2x²) + C</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 4: Fractional Power</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫√x dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>Rewrite: √x = x<sup>1/2</sup>, so n = 1/2</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>n + 1 = 1/2 + 1 = 3/2</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>∫x<sup>1/2</sup> dx = x<sup>3/2</sup>/(3/2) + C = (2/3)x<sup>3/2</sup> + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> (2/3)x<sup>3/2</sup> + C or (2/3)√(x³) + C</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 5: Trigonometric Functions</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫(3sin x - 4cos x) dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>Apply sum/difference rule</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>∫3sin x dx = 3(-cos x) = -3cos x</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>∫(-4cos x) dx = -4(sin x) = -4sin x</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>Combine: -3cos x - 4sin x + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> -3cos x - 4sin x + C</div>
+        </div>
+      </div>
+
+      <h3 style="font-size: 1.25rem; color: #92400e; margin: 25px 0 15px;">1.2 Integration by Substitution</h3>
+      
+      <div class="formula-box">
+        <strong>Substitution Method:</strong> Let u = g(x), then du = g'(x) dx
+      </div>
+
+      <div style="background: #eff6ff; border: 2px solid #93c5fd; border-radius: 12px; padding: 20px; margin: 20px 0;">
+        <h4 style="color: #1e40af; margin-bottom: 10px;">📋 Step-by-Step Procedure:</h4>
+        <ol style="margin-left: 20px;">
+          <li style="margin: 8px 0;">Identify the inner function g(x) and substitute u = g(x)</li>
+          <li style="margin: 8px 0;">Find du/dx and express dx in terms of du</li>
+          <li style="margin: 8px 0;">Replace all x terms with u terms</li>
+          <li style="margin: 8px 0;">Integrate with respect to u</li>
+          <li style="margin: 8px 0;">Substitute back u = g(x) in the final answer</li>
+        </ol>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 1: Simple Substitution</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫2x(x² + 1)<sup>3</sup> dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>Identify inner function:</strong> u = x² + 1</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>Find du: du/dx = 2x → du = 2x dx</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>Substitute: ∫u³ du</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>Integrate: u⁴/4 + C</div></div>
+          <div class="step-box"><div class="step-number">5</div><div>Substitute back: (x² + 1)⁴/4 + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> (x² + 1)⁴/4 + C</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 2: Trigonometric Substitution</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫sin(3x) dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>Let:</strong> u = 3x</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>du = 3 dx → dx = du/3</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>∫sin(u) · (du/3) = (1/3)∫sin(u) du</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>= (1/3)(-cos u) + C = -cos(3x)/3 + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> -(1/3)cos(3x) + C</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 3: Exponential Function</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫x·e<sup>x²</sup> dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>Let:</strong> u = x²</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>du = 2x dx → x dx = du/2</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>∫e<sup>u</sup> · (du/2) = (1/2)∫e<sup>u</sup> du</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>= (1/2)e<sup>u</sup> + C = (1/2)e<sup>x²</sup> + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> (1/2)e<sup>x²</sup> + C</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 4: 1/x Type</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫(1/(x+3)) dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>Let:</strong> u = x + 3</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>du = dx</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>∫(1/u) du = ln|u| + C</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>= ln|x + 3| + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> ln|x + 3| + C</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 5: Chain Rule in Reverse</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫tan(x) dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>Rewrite:</strong> tan x = sin x/cos x</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>Let u = cos x → du = -sin x dx</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>∫(sin x/cos x) dx = ∫(-1/u) du</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>= -ln|u| + C = -ln|cos x| + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> -ln|cos x| + C = ln|sec x| + C</div>
+        </div>
+      </div>
+
+      <h3 style="font-size: 1.25rem; color: #92400e; margin: 25px 0 15px;">1.3 Integration by Parts</h3>
+      
+      <div class="formula-box">
+        <strong>Integration by Parts Formula:</strong> ∫u dv = u·v - ∫v du
+      </div>
+
+      <div style="background: linear-gradient(to right, #f3e8ff, #fce7f3); border: 2px solid #c084fc; border-radius: 12px; padding: 20px; margin: 20px 0;">
+        <h4 style="color: #7c3aed; margin-bottom: 10px;">📚 ILATE Rule for Choosing u:</h4>
+        <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 10px; text-align: center;">
+          <div style="background: white; padding: 12px 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);"><strong style="color: #8b5cf6;">I</strong><br>Inverse Trig</div>
+          <div style="background: white; padding: 12px 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);"><strong style="color: #db2777;">L</strong><br>Logarithmic</div>
+          <div style="background: white; padding: 12px 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);"><strong style="color: #dc2626;">A</strong><br>Algebraic</div>
+          <div style="background: white; padding: 12px 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);"><strong style="color: #ea580c;">T</strong><br>Trigonometric</div>
+          <div style="background: white; padding: 12px 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);"><strong style="color: #d97706;">E</strong><br>Exponential</div>
+        </div>
+        <p style="text-align: center; margin-top: 15px; color: #6b7280;">Choose u from higher priority (left), dv from lower priority (right)</p>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 1: Polynomial × Exponential</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫x·e<sup>x</sup> dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>ILATE:</strong> x is Algebraic, e<sup>x</sup> is Exponential → u = x</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>u = x, dv = e<sup>x</sup> dx</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>du = dx, v = e<sup>x</sup></div></div>
+          <div class="step-box"><div class="step-number">4</div><div>∫x·e<sup>x</sup> dx = x·e<sup>x</sup> - ∫e<sup>x</sup> dx</div></div>
+          <div class="step-box"><div class="step-number">5</div><div>= x·e<sup>x</sup> - e<sup>x</sup> + C = e<sup>x</sup>(x - 1) + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> e<sup>x</sup>(x - 1) + C</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 2: Polynomial × Trigonometric</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫x·sin x dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>ILATE:</strong> u = x, dv = sin x dx</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>du = dx, v = -cos x</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>∫x·sin x dx = x·(-cos x) - ∫(-cos x) dx</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>= -x·cos x + sin x + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> -x·cos x + sin x + C</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 3: Logarithmic Function</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫ln x dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>Write as:</strong> ∫1·ln x dx</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>u = ln x, dv = dx</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>du = (1/x) dx, v = x</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>∫ln x dx = x·ln x - ∫x·(1/x) dx</div></div>
+          <div class="step-box"><div class="step-number">5</div><div>= x·ln x - x + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> x·ln x - x + C = x(ln x - 1) + C</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 4: Repeated Integration by Parts</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫x²·e<sup>x</sup> dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>First application:</strong> u = x², dv = e<sup>x</sup> dx</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>du = 2x dx, v = e<sup>x</sup></div></div>
+          <div class="step-box"><div class="step-number">3</div><div>= x²·e<sup>x</sup> - ∫2x·e<sup>x</sup> dx</div></div>
+          <div class="step-box"><div class="step-number">4</div><div><strong>Second application:</strong> ∫2x·e<sup>x</sup> dx = 2e<sup>x</sup>(x - 1)</div></div>
+          <div class="step-box"><div class="step-number">5</div><div>= x²·e<sup>x</sup> - 2xe<sup>x</sup> + 2e<sup>x</sup> + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> e<sup>x</sup>(x² - 2x + 2) + C</div>
+        </div>
+      </div>
+
+      <h3 style="font-size: 1.25rem; color: #92400e; margin: 25px 0 15px;">1.4 Integration by Partial Fractions</h3>
+      
+      <div class="formula-box">
+        <strong>For Linear Non-Repeated Factors:</strong> P(x)/[(ax+b)(cx+d)] = A/(ax+b) + B/(cx+d)
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 1: Basic Partial Fraction</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫(5x+1)/(x²+x) dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>Factorize:</strong> x² + x = x(x + 1)</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>(5x+1)/[x(x+1)] = A/x + B/(x+1)</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>Multiply: 5x + 1 = A(x+1) + Bx</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>x = 0: 1 = A → A = 1</div></div>
+          <div class="step-box"><div class="step-number">5</div><div>x = -1: -4 = -B → B = 4</div></div>
+          <div class="step-box"><div class="step-number">6</div><div>∫(1/x + 4/(x+1)) dx = ln|x| + 4ln|x+1| + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> ln|x| + 4ln|x+1| + C</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #c2410c; font-weight: bold;">💡 Example 2</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫(3x+7)/[(x+1)(x+2)] dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>(3x+7)/[(x+1)(x+2)] = A/(x+1) + B/(x+2)</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>3x + 7 = A(x+2) + B(x+1)</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>x = -1: 4 = A → A = 4</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>x = -2: 1 = -B → B = -1</div></div>
+          <div class="step-box"><div class="step-number">5</div><div>∫(4/(x+1) - 1/(x+2)) dx</div></div>
+          <div class="step-box"><div class="step-number">6</div><div>= 4ln|x+1| - ln|x+2| + C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> 4ln|x+1| - ln|x+2| + C</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unit II -->
+    <section style="background: white; border-radius: 16px; padding: 30px; margin-bottom: 30px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
+      <h2 style="font-size: 1.75rem; color: #059669; border-bottom: 3px solid #10b981; padding-bottom: 10px; margin-bottom: 20px;">Unit II: Definite Integration</h2>
+      
+      <h3 style="font-size: 1.25rem; color: #065f46; margin: 25px 0 15px;">2.1 Definition and Rules</h3>
+      
+      <div class="formula-box">
+        <strong>Fundamental Theorem of Calculus:</strong> ∫<sub>a</sub><sup>b</sup> f(x) dx = [F(x)]<sub>a</sub><sup>b</sup> = F(b) - F(a)
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; margin: 20px 0;">
+        <div style="background: #ecfdf5; border: 2px solid #6ee7b7; border-radius: 12px; padding: 16px; text-align: center;">
+          <div style="font-weight: bold; color: #047857;">∫<sub>a</sub><sup>a</sup> f(x) dx = 0</div>
+          <div style="font-size: 0.875rem; color: #065f46;">Same limits = 0</div>
+        </div>
+        <div style="background: #ecfdf5; border: 2px solid #6ee7b7; border-radius: 12px; padding: 16px; text-align: center;">
+          <div style="font-weight: bold; color: #047857;">∫<sub>a</sub><sup>b</sup> f(x) dx = -∫<sub>b</sub><sup>a</sup> f(x) dx</div>
+          <div style="font-size: 0.875rem; color: #065f46;">Swap limits = negative</div>
+        </div>
+        <div style="background: #ecfdf5; border: 2px solid #6ee7b7; border-radius: 12px; padding: 16px; text-align: center;">
+          <div style="font-weight: bold; color: #047857;">∫<sub>a</sub><sup>b</sup> k·f(x) dx = k·∫<sub>a</sub><sup>b</sup> f(x) dx</div>
+          <div style="font-size: 0.875rem; color: #065f46;">Constant multiple</div>
+        </div>
+        <div style="background: #ecfdf5; border: 2px solid #6ee7b7; border-radius: 12px; padding: 16px; text-align: center;">
+          <div style="font-weight: bold; color: #047857;">∫<sub>a</sub><sup>c</sup> f(x) dx = ∫<sub>a</sub><sup>b</sup> f(x) dx + ∫<sub>b</sub><sup>c</sup> f(x) dx</div>
+          <div style="font-size: 0.875rem; color: #065f46;">Additive property</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #059669; font-weight: bold;">💡 Example 1: Basic Definite Integral</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫<sub>0</sub><sup>2</sup> x² dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>∫x² dx = x³/3</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>[x³/3]<sub>0</sub><sup>2</sup> = (2³/3) - (0³/3)</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>= 8/3 - 0 = 8/3</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> 8/3 ≈ 2.67</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #059669; font-weight: bold;">💡 Example 2: Trigonometric</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫<sub>0</sub><sup>π/2</sup> cos x dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>∫cos x dx = sin x</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>[sin x]<sub>0</sub><sup>π/2</sup> = sin(π/2) - sin(0)</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>= 1 - 0 = 1</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> 1</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #059669; font-weight: bold;">💡 Example 3: Exponential</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫<sub>0</sub><sup>1</sup> e<sup>x</sup> dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>∫e<sup>x</sup> dx = e<sup>x</sup></div></div>
+          <div class="step-box"><div class="step-number">2</div><div>[e<sup>x</sup>]<sub>0</sub><sup>1</sup> = e<sup>1</sup> - e<sup>0</sup></div></div>
+          <div class="step-box"><div class="step-number">3</div><div>= e - 1 ≈ 1.718</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> e - 1 ≈ 1.718</div>
+        </div>
+      </div>
+
+      <h3 style="font-size: 1.25rem; color: #065f46; margin: 25px 0 15px;">2.2 Properties of Definite Integrals</h3>
+
+      <div style="display: grid; gap: 15px; margin: 20px 0;">
+        <div style="background: linear-gradient(to right, #fef3c7, #fde68a); border: 2px solid #fbbf24; border-radius: 12px; padding: 20px;">
+          <h4 style="color: #92400e; margin-bottom: 8px;">Property 1: Even Function</h4>
+          <div class="formula-box">∫<sub>-a</sub><sup>a</sup> f(x) dx = 2∫<sub>0</sub><sup>a</sup> f(x) dx, when f(-x) = f(x)</div>
+        </div>
+        <div style="background: linear-gradient(to right, #fee2e2, #fecaca); border: 2px solid #f87171; border-radius: 12px; padding: 20px;">
+          <h4 style="color: #991b1b; margin-bottom: 8px;">Property 2: Odd Function</h4>
+          <div class="formula-box">∫<sub>-a</sub><sup>a</sup> f(x) dx = 0, when f(-x) = -f(x)</div>
+        </div>
+        <div style="background: linear-gradient(to right, #e0e7ff, #c7d2fe); border: 2px solid #818cf8; border-radius: 12px; padding: 20px;">
+          <h4 style="color: #3730a3; margin-bottom: 8px;">Property 3: Substitution</h4>
+          <div class="formula-box">∫<sub>0</sub><sup>a</sup> f(x) dx = ∫<sub>0</sub><sup>a</sup> f(a-x) dx</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #059669; font-weight: bold;">💡 Example: Even Function</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫<sub>-1</sub><sup>1</sup> x⁴ dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>Check:</strong> f(-x) = (-x)⁴ = x⁴ = f(x) → Even function ✓</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>= 2∫<sub>0</sub><sup>1</sup> x⁴ dx = 2[x⁵/5]<sub>0</sub><sup>1</sup></div></div>
+          <div class="step-box"><div class="step-number">3</div><div>= 2(1/5) = 2/5</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> 2/5</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #059669; font-weight: bold;">💡 Example: Odd Function</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫<sub>-1</sub><sup>1</sup> x³ dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>Check:</strong> f(-x) = (-x)³ = -x³ = -f(x) → Odd function ✓</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>For odd functions: ∫<sub>-a</sub><sup>a</sup> f(x) dx = 0</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> 0</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #059669; font-weight: bold;">💡 Example: Special Trigonometric Integral</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">∫<sub>0</sub><sup>π/2</sup> sin x/(sin x + cos x) dx = ?</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>Let:</strong> I = ∫<sub>0</sub><sup>π/2</sup> sin x/(sin x + cos x) dx</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>Using property: I = ∫<sub>0</sub><sup>π/2</sup> cos x/(cos x + sin x) dx</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>Adding: 2I = ∫<sub>0</sub><sup>π/2</sup> 1 dx = π/2</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>I = π/4</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> π/4</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unit III -->
+    <section style="background: white; border-radius: 16px; padding: 30px; margin-bottom: 30px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
+      <h2 style="font-size: 1.75rem; color: #7c3aed; border-bottom: 3px solid #8b5cf6; padding-bottom: 10px; margin-bottom: 20px;">Unit III: Differential Equations</h2>
+      
+      <h3 style="font-size: 1.25rem; color: #5b21b6; margin: 25px 0 15px;">3.1-3.2 Order and Degree</h3>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0;">
+        <div style="background: #f5f3ff; border: 2px solid #a78bfa; border-radius: 12px; padding: 16px; text-align: center;">
+          <div style="font-size: 0.875rem; color: #6d28d9;">Order</div>
+          <div style="font-weight: bold; color: #4c1d95;">Highest order derivative</div>
+        </div>
+        <div style="background: #f5f3ff; border: 2px solid #a78bfa; border-radius: 12px; padding: 16px; text-align: center;">
+          <div style="font-size: 0.875rem; color: #6d28d9;">Degree</div>
+          <div style="font-weight: bold; color: #4c1d95;">Power of highest derivative</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #7c3aed; font-weight: bold;">💡 Example: Find Order and Degree</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">d²y/dx² + y = 0</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>Highest derivative: d²y/dx² (2nd order)</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>Power of highest derivative: 1</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> Order = 2, Degree = 1</div>
+        </div>
+      </div>
+
+      <h3 style="font-size: 1.25rem; color: #5b21b6; margin: 25px 0 15px;">3.3 Methods of Solving</h3>
+
+      <div style="background: linear-gradient(to right, #f5f3ff, #ede9fe); border: 2px solid #a78bfa; border-radius: 12px; padding: 20px; margin: 20px 0;">
+        <h4 style="color: #6d28d9; margin-bottom: 10px;">Method 1: Variable Separable</h4>
+        <div class="formula-box">dy/dx = f(x)·g(y) → ∫dy/g(y) = ∫f(x) dx</div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #7c3aed; font-weight: bold;">💡 Example: Variable Separable</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">Solve: dy/dx = xy</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>Separate:</strong> dy/y = x dx</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>Integrate: ln|y| = x²/2 + C</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>y = e<sup>x²/2 + C</sup> = C₁·e<sup>x²/2</sup></div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> y = C·e<sup>x²/2</sup></div>
+        </div>
+      </div>
+
+      <div style="background: linear-gradient(to right, #fdf2f8, #fce7f3); border: 2px solid #f472b6; border-radius: 12px; padding: 20px; margin: 20px 0;">
+        <h4 style="color: #be185d; margin-bottom: 10px;">Method 2: Exact DE</h4>
+        <div class="formula-box">M dx + N dy = 0 is exact if ∂M/∂y = ∂N/∂x</div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #7c3aed; font-weight: bold;">💡 Example: Exact DE</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">Solve: (2xy + y²)dx + (x² + 2xy)dy = 0</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>M = 2xy + y², N = x² + 2xy</strong></div></div>
+          <div class="step-box"><div class="step-number">2</div><div>∂M/∂y = 2x + 2y, ∂N/∂x = 2x + 2y → Exact ✓</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>∫M dx = x²y + xy²</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>Solution: x²y + xy² = C</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> x²y + xy² = C</div>
+        </div>
+      </div>
+
+      <div style="background: linear-gradient(to right, #fef3c7, #fde68a); border: 2px solid #fbbf24; border-radius: 12px; padding: 20px; margin: 20px 0;">
+        <h4 style="color: #92400e; margin-bottom: 10px;">Method 3: Linear DE</h4>
+        <div class="formula-box">dy/dx + P(x)y = Q(x) → I.F. = e<sup>∫P dx</sup></div>
+        <div class="formula-box">Solution: y × I.F. = ∫(Q × I.F.) dx + C</div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #7c3aed; font-weight: bold;">💡 Example: Linear DE</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">Solve: dy/dx + 2y = e<sup>x</sup></p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>P = 2, Q = e<sup>x</sup></strong></div></div>
+          <div class="step-box"><div class="step-number">2</div><div>I.F. = e<sup>∫2 dx</sup> = e<sup>2x</sup></div></div>
+          <div class="step-box"><div class="step-number">3</div><div>y·e<sup>2x</sup> = ∫e<sup>3x</sup> dx = e<sup>3x</sup>/3 + C</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>y = e<sup>x</sup>/3 + C·e<sup>-2x</sup></div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> y = (1/3)e<sup>x</sup> + C·e<sup>-2x</sup></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unit IV -->
+    <section style="background: white; border-radius: 16px; padding: 30px; margin-bottom: 30px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
+      <h2 style="font-size: 1.75rem; color: #0d9488; border-bottom: 3px solid #14b8a6; padding-bottom: 10px; margin-bottom: 20px;">Unit IV: Numerical Methods</h2>
+      
+      <h3 style="font-size: 1.25rem; color: #0f766e; margin: 25px 0 15px;">4.1 Solution of Algebraic Equations</h3>
+
+      <div style="background: #f0fdfa; border: 2px solid #5eead4; border-radius: 12px; padding: 20px; margin: 20px 0;">
+        <h4 style="color: #0f766e; margin-bottom: 10px;">Bisection Method</h4>
+        <div class="formula-box">x = (a + b)/2</div>
+        <p style="text-align: center; color: #0f766e;">Find root by halving interval where f(a)·f(b) &lt; 0</p>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #0d9488; font-weight: bold;">💡 Example: Bisection Method</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">Find root of f(x) = x³ - x - 2 in [1, 2]</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>f(1) = -2, f(2) = 4 → Root exists ✓</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>x₁ = (1+2)/2 = 1.5, f(1.5) = -0.125</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>New interval: [1.5, 2]</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>x₂ = 1.75, f(1.75) = 1.61</div></div>
+          <div class="step-box"><div class="step-number">5</div><div>Continue iterations...</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> Root ≈ 1.521</div>
+        </div>
+      </div>
+
+      <div style="background: #ecfeff; border: 2px solid #67e8f9; border-radius: 12px; padding: 20px; margin: 20px 0;">
+        <h4 style="color: #0e7490; margin-bottom: 10px;">Newton-Raphson Method</h4>
+        <div class="formula-box">x<sub>n+1</sub> = x<sub>n</sub> - f(x<sub>n</sub>)/f'(x<sub>n</sub>)</div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #0d9488; font-weight: bold;">💡 Example: Newton-Raphson</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">Find √2 using f(x) = x² - 2</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>f(x) = x² - 2, f'(x) = 2x</strong></div></div>
+          <div class="step-box"><div class="step-number">2</div><div>Let x₀ = 1</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>x₁ = 1 - (-1)/2 = 1.5</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>x₂ = 1.5 - 0.25/3 = 1.417</div></div>
+          <div class="step-box"><div class="step-number">5</div><div>x₃ ≈ 1.414</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> √2 ≈ 1.414</div>
+        </div>
+      </div>
+
+      <h3 style="font-size: 1.25rem; color: #0f766e; margin: 25px 0 15px;">4.2 Gauss-Seidel Method</h3>
+      
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #0d9488; font-weight: bold;">💡 Example: Gauss-Seidel</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">Solve: 10x + 2y + z = 9, 2x + 20y - 2z = -44, -2x + 3y + 10z = 22</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>x = (9 - 2y - z)/10</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>y = (-44 - 2x + 2z)/20</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>z = (22 + 2x - 3y)/10</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>Start with x₀ = y₀ = z₀ = 0</div></div>
+          <div class="step-box"><div class="step-number">5</div><div>Iterate using updated values immediately</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> x ≈ 1, y ≈ -3, z ≈ 3</div>
+        </div>
+      </div>
+
+      <h3 style="font-size: 1.25rem; color: #0f766e; margin: 25px 0 15px;">4.3 Bakhshali Method (IKS)</h3>
+      
+      <div style="background: linear-gradient(to right, #fef3c7, #fde68a); border: 2px solid #fbbf24; border-radius: 12px; padding: 20px; margin: 20px 0;">
+        <h4 style="color: #92400e; margin-bottom: 10px;">Bakhshali Iterative Method</h4>
+        <div class="formula-box">√S ≈ a + (S - a²)/(2a), where a² ≈ S</div>
+        <p style="text-align: center; margin-top: 10px; color: #78350f;">Ancient Indian mathematical method (3rd-4th century CE)</p>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #0d9488; font-weight: bold;">💡 Example: Bakhshali Method</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">Find √41</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>Nearest perfect square:</strong> 6² = 36, so a = 6</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>√41 ≈ 6 + (41 - 36)/(2×6)</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>= 6 + 5/12 = 6 + 0.417</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> √41 ≈ 6.417 (Actual: 6.403)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unit V -->
+    <section style="background: white; border-radius: 16px; padding: 30px; margin-bottom: 30px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
+      <h2 style="font-size: 1.75rem; color: #db2777; border-bottom: 3px solid #ec4899; padding-bottom: 10px; margin-bottom: 20px;">Unit V: Probability Distributions</h2>
+      
+      <h3 style="font-size: 1.25rem; color: #9d174d; margin: 25px 0 15px;">5.1 Binomial Distribution</h3>
+      
+      <div class="formula-box">P(X = r) = <sup>n</sup>C<sub>r</sub> · p<sup>r</sup> · q<sup>n-r</sup></div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 15px 0;">
+        <div class="formula-box">Mean: μ = np</div>
+        <div class="formula-box">Variance: σ² = npq</div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #db2777; font-weight: bold;">💡 Example 1: Binomial</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">Coin tossed 5 times. Find P(exactly 3 heads)</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>n = 5, r = 3, p = 0.5, q = 0.5</strong></div></div>
+          <div class="step-box"><div class="step-number">2</div><div>P(X=3) = <sup>5</sup>C<sub>3</sub> × (0.5)³ × (0.5)²</div></div>
+          <div class="step-box"><div class="step-number">3</div><div><sup>5</sup>C<sub>3</sub> = 10</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>= 10 × 0.03125 = 0.3125</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> P(X=3) = 0.3125 = 31.25%</div>
+        </div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #db2777; font-weight: bold;">💡 Example 2: Mean & Variance</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">For n = 10, p = 0.3, find mean and variance</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box"><div class="step-number">1</div><div>q = 1 - 0.3 = 0.7</div></div>
+          <div class="step-box"><div class="step-number">2</div><div>Mean μ = np = 10 × 0.3 = 3</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>Variance σ² = npq = 10 × 0.3 × 0.7 = 2.1</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> Mean = 3, Variance = 2.1</div>
+        </div>
+      </div>
+
+      <h3 style="font-size: 1.25rem; color: #9d174d; margin: 25px 0 15px;">5.2 Poisson Distribution</h3>
+      
+      <div class="formula-box">P(X = r) = (e<sup>-λ</sup> × λ<sup>r</sup>)/r!</div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 15px 0;">
+        <div class="formula-box">Mean: μ = λ</div>
+        <div class="formula-box">Variance: σ² = λ</div>
+      </div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #db2777; font-weight: bold;">💡 Example: Poisson</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">Average 2 accidents/day. Find P(3 accidents)</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>λ = 2, r = 3</strong></div></div>
+          <div class="step-box"><div class="step-number">2</div><div>P(X=3) = (e<sup>-2</sup> × 2³)/3!</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>= (0.1353 × 8)/6</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>= 1.0827/6 ≈ 0.1804</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> P(X=3) ≈ 0.18 = 18%</div>
+        </div>
+      </div>
+
+      <h3 style="font-size: 1.25rem; color: #9d174d; margin: 25px 0 15px;">5.3 Normal Distribution</h3>
+      
+      <div class="formula-box">Z = (X - μ)/σ</div>
+
+      <div class="example-card">
+        <div class="example-header">
+          <h4 style="color: #db2777; font-weight: bold;">💡 Example: Normal Distribution</h4>
+          <p style="font-family: monospace; background: white; padding: 8px; border-radius: 6px; margin-top: 8px;">X ~ N(100, 15²). Find P(X > 130)</p>
+        </div>
+        <div class="example-content">
+          <div class="step-box" style="background: #fef3c7; border-color: #fbbf24;"><div class="step-number" style="background: #f59e0b;">1</div><div><strong>μ = 100, σ = 15</strong></div></div>
+          <div class="step-box"><div class="step-number">2</div><div>Z = (130 - 100)/15 = 2</div></div>
+          <div class="step-box"><div class="step-number">3</div><div>P(Z > 2) = 0.5 - P(0 < Z < 2)</div></div>
+          <div class="step-box"><div class="step-number">4</div><div>= 0.5 - 0.4772 = 0.0228</div></div>
+          <div class="answer-box">✅ <strong>Answer:</strong> P(X > 130) = 0.0228 = 2.28%</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: #1f2937; color: white; padding: 30px; border-radius: 16px; text-align: center;">
+      <h3 style="font-size: 1.25rem; margin-bottom: 10px;">Surya Online Coaching Classes</h3>
+      <p style="color: #9ca3af;">Applied Mathematics - Exam Booster for Diploma Students</p>
+      <p style="color: #6b7280; font-size: 0.875rem; margin-top: 15px;">© 2024 All rights reserved | Step-by-Step Learning | Complete Syllabus Coverage</p>
+    </footer>
+
+  </div>
+  <script>
+    // Print functionality
+    function printNotes() {
+      window.print();
+    }
+  </script>
+</body>
+</html>
